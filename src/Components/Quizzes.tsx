@@ -265,7 +265,7 @@ const handleNext = () => {
     </div>
   ))}
 
-  <div className=" text-md text-black  text-center ">Page : {page}</div>
+  <div className=" text-2xl text-black  text-center  ">Page : {page}</div>
 
 
 </div>
